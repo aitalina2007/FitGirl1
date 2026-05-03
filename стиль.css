@@ -1,0 +1,18 @@
+body{
+    color:rgb(0, 0, 0);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    text-align:center;
+    padding-top: 70px;
+    -webkit-text-stroke: 1px rgb(0, 0, 0);
+
+    background-image: url('розовый фон.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.isits{
+    color: rgb(6, 6, 6);
+}
+#dobro{
+    color: rgb(16, 15, 15);
+}
